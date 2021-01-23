@@ -1,0 +1,1 @@
+Wiki page created to test the GitHub webhook integration with an azure function.
